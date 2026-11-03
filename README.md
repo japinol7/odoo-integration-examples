@@ -14,8 +14,8 @@
 	Dependencies:
       * git+https://github.com/japinol7/odoo-jsonrpc.git@v0.0.7
       * git+https://github.com/japinol7/odoo-xmlrpc.git@v0.0.7
-	Python requires: 3.13 or greater.
-    Tested against Odoo 18.0 CE.
+	Python requires: 3.14 or greater.
+    Tested against Odoo 18.0 CE and Odoo 19.0 CE.
 <br>
 
 
